@@ -12,7 +12,8 @@
 ***
 
 ```
-GET			http://localhost:8080/api/user_birthday?id={user-id}
+|GET			|http://localhost:8080/api/user_birthday?id={user-id}|
+|:------|:----|
 
 Response:
 {
@@ -28,14 +29,3 @@ Bad Response:
 
 
 ***
-
-
-| Status | Response  |
-| ------ | --------- |
-| 200    | `json`                          |
-|        | `   {`                          |
-|        | ` "id": 10,`                    |
-|        | ` "username": "alanpartridge",` |
-|        | ` more code...`                 |
-|        | `}`                             |
-| 400    |   
