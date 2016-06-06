@@ -7,7 +7,8 @@
 
 ***
 
-`GET			http://localhost:8080/api/user_birthday?id={user-id}
+`
+GET			http://localhost:8080/api/user_birthday?id={user-id}
 
 Response:
 {
@@ -18,4 +19,5 @@ Response:
 Bad Response:
 {
 	"status" : "error"
-}`
+}
+`
