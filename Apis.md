@@ -18,5 +18,5 @@
 |               User's movies         ||
 | ------------- |:-------------|
 | GET      |       http://localhost:8080/api/user_movies?id={user-id}     |
-| Response         |  {<br>"status" : "ok",<br>"movies" : [Object]<br>}|
+| Response         |  {<br>"status" : "ok",<br>"movies" : {<br>[movie_id]: {<br>"Name" : [movie title]<br>}<br>} {<br>}|
 | Bad Response         |  {<br>"status" : "error",<br>}|
