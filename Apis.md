@@ -19,3 +19,14 @@ Bad Response:
 	"status" : "error"
 }
 `
+
+
+
+`
+GET  http://localhost:8080/api/user_birthday?id={user-id}
+Response:
+{
+ciao
+ciao
+}
+`
