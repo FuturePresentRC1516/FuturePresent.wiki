@@ -23,10 +23,11 @@ Bad Response:
 
 
 `
-GET  http://localhost:8080/api/user_birthday?id={user-id}
-Response:
-{
-ciao
-ciao
-}
+Response {
+			"status" : "response_status"
+			"movies" : "obj_movies"
+			"music"  : "obj_music"
+			"games"  : "obj_games"
+			"books"  : "obj_books"
+	 }
 `
