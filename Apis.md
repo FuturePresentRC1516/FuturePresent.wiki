@@ -21,7 +21,7 @@ Bad Response:
 `
 
 
-
+|
 `
 Response {
 			"status" : "response_status"
@@ -30,4 +30,4 @@ Response {
 			"games"  : "obj_games"
 			"books"  : "obj_books"
 	 }
-`
+`|
