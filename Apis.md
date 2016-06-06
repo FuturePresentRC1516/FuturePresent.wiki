@@ -17,29 +17,6 @@ Bad Response:
 
 ***
 
-|               User's likes          ||
-| ------------- |:-------------|
-|	GET	|	http://localhost:8080/api/user_likes?id={user-id}	|
-
-Response:
-```
-{
-	"status" : "ok",
-	"movies" : [Object],
-	"music"  : [Object],
-	"games"  : [Object],
-	"books"  : [Object]
-}
-```
-Bad Response:
-```
-{
-	"status" : "error"
-}
-```
-
-***
-
 |               User's movies          ||
 | ------------- |:-------------|
 |	GET	|	http://localhost:8080/api/user_movies?id={user-id}	|
@@ -137,6 +114,28 @@ Bad Response:
 	"status" : "error"
 }
 ```
+***
+
+|               User's likes          ||
+| ------------- |:-------------|
+|	GET	|	http://localhost:8080/api/user_likes?id={user-id}	|
+
+Response:
+```
+{
+	"status" : "ok",
+	"movies" : [Object],
+	"music"  : [Object],
+	"games"  : [Object],
+	"books"  : [Object]
+}
+```
+Bad Response:
+```
+{
+	"status" : "error"
+}
+```
 
 ***********************************************************************************************************
 |               Friend's birthday          ||
@@ -148,29 +147,6 @@ Response:
 {
 	"status" : "ok",
 	"birthday" : "mm/dd/yyyy"
-}
-```
-Bad Response:
-```
-{
-	"status" : "error"
-}
-```
-
-***
-
-|               Friend's likes          ||
-| ------------- |:-------------|
-|	GET	|	http://localhost:8080/api/friend_likes?id={user-id}&friend={friend-id} 	|
-
-Response:
-```
-{
-	"status" : "ok",
-	"movies" : [Object],
-	"music"  : [Object],
-	"games"  : [Object],
-	"books"  : [Object]
 }
 ```
 Bad Response:
@@ -279,3 +255,28 @@ Bad Response:
 	"status" : "error"
 }
 ```
+
+***
+
+|               Friend's likes          ||
+| ------------- |:-------------|
+|	GET	|	http://localhost:8080/api/friend_likes?id={user-id}&friend={friend-id} 	|
+
+Response:
+```
+{
+	"status" : "ok",
+	"movies" : [Object],
+	"music"  : [Object],
+	"games"  : [Object],
+	"books"  : [Object]
+}
+```
+Bad Response:
+```
+{
+	"status" : "error"
+}
+```
+
+***
