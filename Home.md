@@ -8,7 +8,7 @@
 ***
 
 |               User's likes          ||
-| ------------- |:-------------:|
+| ------------- |:-------------|
 | GET      |       http://localhost:8080/api/user_likes?id={user-id}     |
-| Response         |  {<br>"status" : [Object],<br>"movies" : [Object],<br>"music"  : [Object],<br>"games"  : [Object],<br>"books"  : [Object]<br>
-	 }|
+| Response         |  {<br>"status" : "ok",<br>"movies" : [Object],<br>"music"  : [Object],<br>"games"  : [Object],<br>"books"  : [Object]<br>}|
+| Bad Response         |  {<br>"status" : "error",<br>"movies" : [Object],<br>"music"  : [Object],<br>"games"  : [Object],<br>"books"  : [Object]<br>}|
